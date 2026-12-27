@@ -1,5 +1,11 @@
 # pequalnp proofs
 
+> **Fork**　[open-goat/pequalnp-proofs](https://github.com/open-goat/pequalnp-proofs)
+>
+> This is a reading copy. The original maintainers track project status and contributions in the upstream repository.
+>
+> [Upstream README](https://github.com/open-goat/pequalnp-proofs#readme) · [Licence](LICENSE)
+
 Lean 4 proofs about computational complexity, each one machine-checked. The site that shows
 what is checked and what is not: https://pequalnp.com
 
